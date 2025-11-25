@@ -1,0 +1,5 @@
+D:\New folder\WebApplication1.CQRS\src\Infrastructure\obj\Debug\net9.0\WebApplication1.Infrastructure.csproj.AssemblyReference.cache
+D:\New folder\WebApplication1.CQRS\src\Infrastructure\obj\Debug\net9.0\WebApplication1.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\WebApplication1.CQRS\src\Infrastructure\obj\Debug\net9.0\WebApplication1.Infrastructure.AssemblyInfoInputs.cache
+D:\New folder\WebApplication1.CQRS\src\Infrastructure\obj\Debug\net9.0\WebApplication1.Infrastructure.AssemblyInfo.cs
+D:\New folder\WebApplication1.CQRS\src\Infrastructure\obj\Debug\net9.0\WebApplication1.Infrastructure.csproj.CoreCompileInputs.cache

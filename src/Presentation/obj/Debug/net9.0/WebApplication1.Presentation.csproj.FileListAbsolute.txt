@@ -1,0 +1,9 @@
+D:\New folder\WebApplication1.CQRS\src\Presentation\obj\Debug\net9.0\WebApplication1.Presentation.csproj.AssemblyReference.cache
+D:\New folder\WebApplication1.CQRS\src\Presentation\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\New folder\WebApplication1.CQRS\src\Presentation\obj\Debug\net9.0\WebApplication1.Presentation.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\WebApplication1.CQRS\src\Presentation\obj\Debug\net9.0\WebApplication1.Presentation.AssemblyInfoInputs.cache
+D:\New folder\WebApplication1.CQRS\src\Presentation\obj\Debug\net9.0\WebApplication1.Presentation.AssemblyInfo.cs
+D:\New folder\WebApplication1.CQRS\src\Presentation\obj\Debug\net9.0\WebApplication1.Presentation.csproj.CoreCompileInputs.cache
+D:\New folder\WebApplication1.CQRS\src\Presentation\obj\Debug\net9.0\WebApplication1.Presentation.MvcApplicationPartsAssemblyInfo.cache
+D:\New folder\WebApplication1.CQRS\src\Presentation\obj\Debug\net9.0\WebApplication1.Presentation.RazorAssemblyInfo.cache
+D:\New folder\WebApplication1.CQRS\src\Presentation\obj\Debug\net9.0\WebApplication1.Presentation.RazorAssemblyInfo.cs

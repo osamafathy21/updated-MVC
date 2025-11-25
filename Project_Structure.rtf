@@ -1,0 +1,78 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0 Calibri;}}
+\fs36 Project Structure Diagram\par
+\par
+\fs24 Solution: WebApplication1.CQRS\par
+\par
+\fs20 Overview (projects and key folders):\par
+\par
+- Presentation (Razor Pages)\par
+ - Pages\par
+ - wwwroot\par
+ - Program.cs / Startup.cs\par
+ - Utilities\par
+ - IdentityInitializer.cs\par
+ - appsettings.json\par
+\par
+- Infrastructure\par
+ - Persistence\par
+ - AppDbContext.cs\par
+ - GenericRepository.cs\par
+ - UnitOfWork.cs\par
+ - Identity\par
+ - ApplicationUser.cs\par
+ - ApplicationRole.cs\par
+ - ServiceRegistration\par
+ - InfrastructureServiceRegistration.cs\par
+\par
+- Application\par
+ - Features\par
+ - Courses, Departments, etc. (CQRS handlers)\par
+ - Common\par
+ - Mappings\par
+ - ServiceRegistration\par
+ - ApplicationServiceRegistration.cs\par
+\par
+- Domain\par
+ - Entities\par
+ - Course.cs, Student.cs, Instructor.cs, Enrollment.cs, Grade.cs\par
+ - Repositories\par
+ - IRepository.cs\par
+ - IUnitOfWork.cs\par
+\par
+\par
+\fs20 Text diagram (tree):\par
+\par
+WebApplication1.CQRS.sln\par
++-- src\par
+ +-- Presentation (WebApplication1.Presentation)\par
+ | +-- Pages\par
+ | +-- Utilities\par
+ | +-- IdentityInitializer.cs\par
+ | +-- appsettings.json\par
+ +-- Infrastructure (WebApplication1.Infrastructure)\par
+ | +-- Persistence\par
+ | | +-- AppDbContext.cs\par
+ | | +-- GenericRepository.cs\par
+ | | +-- UnitOfWork.cs\par
+ | +-- Identity\par
+ | | +-- ApplicationUser.cs\par
+ | | +-- ApplicationRole.cs\par
+ | +-- ServiceRegistration\par
+ | +-- InfrastructureServiceRegistration.cs\par
+ +-- Application (WebApplication1.Application)\par
+ | +-- Features\par
+ | +-- Common\par
+ | +-- Mappings\par
+ | +-- ServiceRegistration\par
+ | +-- ApplicationServiceRegistration.cs\par
+ +-- Domain (WebApplication1.Domain)\par
+ +-- Entities\par
+ +-- Repositories\par
+ +-- IRepository.cs\par
+ +-- IUnitOfWork.cs\par
+\par
+\fs18 Notes:\par
+- This diagram is a high-level view for developers.\par
+- To visualize with shapes, open this file in Word and convert the tree to SmartArt or draw boxes.\par
+}

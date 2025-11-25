@@ -1,0 +1,86 @@
+﻿@model WebApplication1.Models.Student
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<!-- ✅ Validation Summary -->
+<div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+<div class="mb-3">
+    <label asp-for="Name" class="form-label"></label>
+    <input asp-for="Name" class="form-control" placeholder="Enter student name" />
+    <span asp-validation-for="Name" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Age" class="form-label"></label>
+    <input asp-for="Age" type="number" class="form-control" placeholder="Enter student age" />
+    <span asp-validation-for="Age" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Email" class="form-label"></label>
+    <input asp-for="Email" class="form-control" placeholder="example@mail.com" />
+    <span asp-validation-for="Email" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Image" class="form-label"></label>
+    <input asp-for="Image" class="form-control" placeholder="Image path or URL" />
+</div>
+
+<div class="mb-3">
+    <label asp-for="Address" class="form-label"></label>
+    <input asp-for="Address" class="form-control" placeholder="Enter address" />
+    <span asp-validation-for="Address" class="text-danger"></span>
+</div>
+<div class="form-group mb-3">
+    <label asp-for="DepartmentId" class="form-label"></label>
+
+    @{
+        // 1. Safely check if the ViewBag.Departments SelectList has any items.
+        var departmentList = ViewBag.Departments as SelectList;
+        var departmentsExist = departmentList != null && departmentList.Any();
+    }
+
+    <select asp-for="DepartmentId" class="form-control" asp-items="@departmentList">
+        @if (!departmentsExist)
+        {
+            <option value="">-- No Departments Found (Optional) --</option>
+        }
+        else
+        {
+            <option value="">-- Select a Department --</option>
+        }
+    </select>
+
+    <span asp-validation-for="DepartmentId" class="text-danger"></span>
+
+    @if (!departmentsExist)
+    {
+        <small class="form-text text-muted">
+            The Department selection is optional because no departments are currently available in the system.
+        </small>
+    }
+</div>
+
+@* <div class="form-group mb-3">
+    <label asp-for="DepartmentId" class="form-label"></label>
+    <select asp-for="DepartmentId" asp-items="ViewBag.Departments" class="form-control">
+        <option value="">-- Select Department --</option>
+    </select>
+    <span asp-validation-for="DepartmentId" class="text-danger"></span>
+</div> *@
+
+<!-- ✅ إظهار الكورسات فقط لو متاحة -->
+@if (ViewBag.Courses != null && ((IEnumerable<SelectListItem>)ViewBag.Courses).Any())
+{
+    <div class="form-group mb-3">
+        <label class="form-label">Courses</label>
+        <select name="selectedCourses" asp-items="ViewBag.Courses" multiple class="form-control"></select>
+    </div>
+}
+else
+{
+    <div class="alert alert-info text-center">
+        📘 No courses available at the moment.
+    </div>
+}

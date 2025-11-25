@@ -1,0 +1,66 @@
+Project: WebApplication1 (Razor Pages)
+
+Overview
+
+This solution is a Razor Pages web application organized into four projects:
+- `Presentation` — Razor Pages UI and app configuration
+- `Infrastructure` — EF Core DbContext, Identity types, repositories, unit of work, and DI registration
+- `Application` — application layer (mapping, MediatR handlers, DTOs, validation)
+- `Domain` — domain entities, interfaces and common types
+
+Key features used
+
+1) Razor Pages
+- The UI is implemented as Razor Pages (in `Presentation`). Use standard Razor Pages routing and page models.
+
+2) Entity Framework Core (SQL Server)
+- `AppDbContext` in `Infrastructure/Persistence` derives from `IdentityDbContext<ApplicationUser, ApplicationRole, string>`.
+- Domain entities are registered as `DbSet<T>`s. Many-to-many and composite keys are configured in `OnModelCreating`.
+- Connection string key: `DefaultConnection` (configured in `appsettings.json` in `Presentation`).
+
+3) ASP.NET Core Identity
+- Custom user and role types: `ApplicationUser` and `ApplicationRole` (in `Infrastructure/Identity`).
+- Identity is registered in DI through `AddIdentityCore<ApplicationUser>().AddRoles<ApplicationRole>().AddEntityFrameworkStores<AppDbContext>()` in `Infrastructure/ServiceRegistration/InfrastructureServiceRegistration.cs`.
+- Note: token providers (e.g., `AddDefaultTokenProviders`) may require additional package references depending on target packages.
+
+4) Repository + Unit of Work
+- `GenericRepository<T>` implements `IRepository<T>` for basic CRUD operations.
+- `UnitOfWork` implements `IUnitOfWork` and encapsulates `SaveChangesAsync` and `Dispose`.
+- Repositories and UoW are registered in DI in `InfrastructureServiceRegistration`.
+
+5) Application layer
+- AutoMapper mappings live in `Application/Common/Mappings/MappingProfile.cs`.
+- MediatR is used for CQRS style requests and handlers (application commands/queries).
+- FluentValidation is wired for validators.
+
+6) Dependency Injection and Service Registration
+- The `Infrastructure` project exposes an extension method `AddInfrastructureServices(this IServiceCollection, IConfiguration)` that registers DbContext, Identity, repositories, and unit-of-work.
+- The `Application` project exposes `AddApplicationServices(IServiceCollection)` to register AutoMapper, MediatR, and FluentValidation.
+- The `Presentation` project should call these during application startup (e.g., in `Program.cs` or `Startup`) to wire up services.
+
+How to run locally
+
+1) Ensure SQL Server is available and update `DefaultConnection` in `src/Presentation/appsettings.json`.
+2) From the solution root run:
+ - `dotnet restore`
+ - `dotnet build`
+3) Create and apply EF migrations from the project containing `AppDbContext` (Infrastructure):
+ - `dotnet ef migrations add Initial --project src/Infrastructure --startup-project src/Presentation`
+ - `dotnet ef database update --project src/Infrastructure --startup-project src/Presentation`
+4) Run the web app:
+ - `dotnet run --project src/Presentation`
+
+Where to extend
+
+- Add pages in `Presentation/Pages` for UI features.
+- Add domain entities in `Domain/Entities` and register DbSets in `AppDbContext`.
+- Add repository interfaces in `Domain/Repositories` and implement custom repositories in `Infrastructure/Persistence`.
+- Add MediatR handlers in `Application/Features` for CQRS operations.
+
+Notes and tips
+
+- If you need full Identity features (default token providers, two-factor, external logins), ensure the correct Identity packages are referenced and use `AddIdentity<TUser, TRole>()` in startup.
+- Keep migrations in the `Infrastructure` project to keep the data layer cohesive.
+- Use the registered `IRepository<T>` and `IUnitOfWork` from services when implementing application handlers.
+
+If you want, I can also generate a `README.md` with the same content or add step-by-step examples for common tasks (create a user, seed data, add a page).

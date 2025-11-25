@@ -1,0 +1,17 @@
+﻿@model WebApplication1.Models.Course
+@{
+    ViewData["Title"] = "Add Course";
+}
+
+<h3 class="mb-3">Add New Course</h3>
+
+<form asp-action="Add" method="post">
+    @Html.Partial("_CourseFormPartial", Model)
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="GetAll" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

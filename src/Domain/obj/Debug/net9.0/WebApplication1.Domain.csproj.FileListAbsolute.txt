@@ -1,0 +1,12 @@
+D:\New folder\WebApplication1.CQRS\src\Domain\bin\Debug\net9.0\WebApplication1.Domain.deps.json
+D:\New folder\WebApplication1.CQRS\src\Domain\bin\Debug\net9.0\WebApplication1.Domain.dll
+D:\New folder\WebApplication1.CQRS\src\Domain\bin\Debug\net9.0\WebApplication1.Domain.pdb
+D:\New folder\WebApplication1.CQRS\src\Domain\obj\Debug\net9.0\WebApplication1.Domain.csproj.AssemblyReference.cache
+D:\New folder\WebApplication1.CQRS\src\Domain\obj\Debug\net9.0\WebApplication1.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\WebApplication1.CQRS\src\Domain\obj\Debug\net9.0\WebApplication1.Domain.AssemblyInfoInputs.cache
+D:\New folder\WebApplication1.CQRS\src\Domain\obj\Debug\net9.0\WebApplication1.Domain.AssemblyInfo.cs
+D:\New folder\WebApplication1.CQRS\src\Domain\obj\Debug\net9.0\WebApplication1.Domain.csproj.CoreCompileInputs.cache
+D:\New folder\WebApplication1.CQRS\src\Domain\obj\Debug\net9.0\WebApplication1.Domain.dll
+D:\New folder\WebApplication1.CQRS\src\Domain\obj\Debug\net9.0\refint\WebApplication1.Domain.dll
+D:\New folder\WebApplication1.CQRS\src\Domain\obj\Debug\net9.0\WebApplication1.Domain.pdb
+D:\New folder\WebApplication1.CQRS\src\Domain\obj\Debug\net9.0\ref\WebApplication1.Domain.dll

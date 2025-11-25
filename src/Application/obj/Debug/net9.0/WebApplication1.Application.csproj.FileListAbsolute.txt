@@ -1,0 +1,15 @@
+D:\New folder\WebApplication1.CQRS\src\Application\bin\Debug\net9.0\WebApplication1.Application.deps.json
+D:\New folder\WebApplication1.CQRS\src\Application\bin\Debug\net9.0\WebApplication1.Application.dll
+D:\New folder\WebApplication1.CQRS\src\Application\bin\Debug\net9.0\WebApplication1.Application.pdb
+D:\New folder\WebApplication1.CQRS\src\Application\bin\Debug\net9.0\WebApplication1.Domain.dll
+D:\New folder\WebApplication1.CQRS\src\Application\bin\Debug\net9.0\WebApplication1.Domain.pdb
+D:\New folder\WebApplication1.CQRS\src\Application\obj\Debug\net9.0\WebApplication1.Application.csproj.AssemblyReference.cache
+D:\New folder\WebApplication1.CQRS\src\Application\obj\Debug\net9.0\WebApplication1.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\WebApplication1.CQRS\src\Application\obj\Debug\net9.0\WebApplication1.Application.AssemblyInfoInputs.cache
+D:\New folder\WebApplication1.CQRS\src\Application\obj\Debug\net9.0\WebApplication1.Application.AssemblyInfo.cs
+D:\New folder\WebApplication1.CQRS\src\Application\obj\Debug\net9.0\WebApplication1.Application.csproj.CoreCompileInputs.cache
+D:\New folder\WebApplication1.CQRS\src\Application\obj\Debug\net9.0\WebAppli.D223C664.Up2Date
+D:\New folder\WebApplication1.CQRS\src\Application\obj\Debug\net9.0\WebApplication1.Application.dll
+D:\New folder\WebApplication1.CQRS\src\Application\obj\Debug\net9.0\refint\WebApplication1.Application.dll
+D:\New folder\WebApplication1.CQRS\src\Application\obj\Debug\net9.0\WebApplication1.Application.pdb
+D:\New folder\WebApplication1.CQRS\src\Application\obj\Debug\net9.0\ref\WebApplication1.Application.dll

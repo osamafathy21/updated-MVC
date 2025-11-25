@@ -1,0 +1,123 @@
+WebApplication1 - Detailed Project Structure Diagram
+
+Solution: WebApplication1.CQRS
+
+1) High-level Project Layout
+
+- Presentation (WebApplication1.Presentation) - Razor Pages UI and app host
+ - Pages
+ - Index.cshtml / Index.cshtml.cs
+ - Courses/ (list, create, edit pages)
+ - Departments/ (pages)
+ - Utilities
+ - IdentityInitializer.cs (seeds roles and admin user at startup)
+ - Program.cs (wires services, middleware, endpoint routing)
+ - appsettings.json (includes DefaultConnection string)
+
+- Infrastructure (WebApplication1.Infrastructure) - Data + Identity + Repositories
+ - Persistence
+ - AppDbContext.cs (IdentityDbContext<ApplicationUser, ApplicationRole, string>)
+ - GenericRepository.cs (IRepository<T> implementation)
+ - UnitOfWork.cs (IUnitOfWork, SaveChangesAsync)
+ - Identity
+ - ApplicationUser.cs (extends IdentityUser, adds FirstName, LastName)
+ - ApplicationRole.cs (extends IdentityRole)
+ - ServiceRegistration
+ - InfrastructureServiceRegistration.cs (extension to register DbContext, Identity, repos, UoW)
+
+- Application (WebApplication1.Application) - Application services, CQRS, mapping, validation
+ - Features (CQRS handlers)
+ - Courses
+ - Commands (CreateCourseCommand, UpdateCourseCommand)
+ - Queries (GetCourseListQuery)
+ - Common
+ - Mappings
+ - MappingProfile.cs (AutoMapper profiles)
+ - ServiceRegistration
+ - ApplicationServiceRegistration.cs (registers AutoMapper, MediatR, FluentValidation)
+
+- Domain (WebApplication1.Domain) - Entities and repository contracts
+ - Entities
+ - Course.cs (Id, Title, Credits, DepartmentId)
+ - Department.cs
+ - Instructor.cs
+ - Student.cs
+ - Enrollment.cs (CourseId, StudentId composite key)
+ - Grade.cs
+ - CourseInstructor.cs (CourseId, InstructorId composite key)
+ - Repositories
+ - IRepository<T> (CRUD contract)
+ - IUnitOfWork
+
+2) Visual (text) Diagram - Modules and Call Flow
+
+WebApplication1.CQRS.sln
++-- src
+ +-- Presentation (Razor Pages)
+ | +-- Pages/ <-- UI (Razor) - requests hit PageModel handlers
+ | +-- Utilities/IdentityInitializer.cs <-- Seeds roles & admin on startup
+ | +-- Program.cs <-- Calls services.AddApplicationServices() and services.AddInfrastructureServices()
+ +-- Infrastructure (Data + Identity)
+ | +-- Persistence/AppDbContext.cs <-- Entities, Identity schema, OnModelCreating relationships
+ | +-- Persistence/GenericRepository.cs <-- CRUD via DbSet<T>
+ | +-- Persistence/UnitOfWork.cs <-- SaveChangesAsync wrapper
+ | +-- Identity/ApplicationUser.cs, ApplicationRole.cs
+ | +-- ServiceRegistration/InfrastructureServiceRegistration.cs <-- DI wiring for DbContext, Identity, repos
+ +-- Application (CQRS + Mapping)
+ | +-- Features/Courses (CreateCourseCommand -> Handler uses IRepository<Course> & IUnitOfWork)
+ | +-- Common/Mappings/MappingProfile.cs
+
+Call Flow (example: create course)
+1. User submits form on Pages/Courses/Create.cshtml
+2. PageModel calls Mediator.Send(new CreateCourseCommand { ... }) (or calls Application service)
+3. CreateCourseCommandHandler (Application) receives command, maps DTO to Course entity using AutoMapper
+4. Handler calls IRepository<Course>.AddAsync(course) (Infrastructure: GenericRepository)
+5. Handler calls IUnitOfWork.SaveChangesAsync() -> AppDbContext.SaveChangesAsync() -> SQL Server
+6. Handler returns new Id to PageModel -> Page redirects to list page
+
+3) Data Model & Relationships (entities)
+
+- Department (Id)1 --- * Course (DepartmentId FK)
+- Course (Id) * --- * Instructor via CourseInstructor (CourseId, InstructorId) (join entity)
+- Student (Id) * --- * Course via Enrollment (CourseId, StudentId composite key)
+- Enrollment contains grade information and links Student <-> Course
+
+4) Identity & Security Flow
+
+- ApplicationUser extends IdentityUser with FirstName and LastName.
+- Identity tables are created by EF Core migrations from AppDbContext.
+- InfrastructureServiceRegistration.AddInfrastructureServices() registers Identity with AddIdentityCore<ApplicationUser>().AddRoles<ApplicationRole>().AddEntityFrameworkStores<AppDbContext>().
+- IdentityInitializer.SeedRolesAndUsersAsync is called at app startup (Program.cs) to ensure roles and an admin user exist.
+- Razor Pages use [Authorize(Roles = "Admin")] or User.IsInRole("Instructor") checks to secure pages.
+
+5) Service Registration & Startup Sequence
+
+Program.cs (typical) - startup tasks in order:
+- Build configuration (reads appsettings.json)
+- services.AddApplicationServices(); // AutoMapper, MediatR, FluentValidation
+- services.AddInfrastructureServices(Configuration); // DbContext, Identity, repositories, UoW
+- Configure authentication, cookie policy, authorization policies
+- Build app, apply migrations (optional), call IdentityInitializer.SeedRolesAndUsersAsync(...)
+- app.MapRazorPages(); app.Run();
+
+6) EF Migrations & DB Setup
+
+- Keep migrations in Infrastructure project (where AppDbContext lives).
+- Example commands from solution root:
+ - dotnet ef migrations add Initial --project src/Infrastructure --startup-project src/Presentation
+ - dotnet ef database update --project src/Infrastructure --startup-project src/Presentation
+
+7) Extension Points & Where to Add Features
+
+- New pages: add Razor Pages under Presentation/Pages/FeatureName and PageModel (call Mediator or services).
+- New domain entity: add class under Domain/Entities, add DbSet in AppDbContext, create migration.
+- Custom repository: add interface in Domain/Repositories, implement in Infrastructure/Persistence and register in InfrastructureServiceRegistration.
+- New MediatR handlers: add commands/queries under Application/Features/FeatureName.
+- Seed data: add seeder classes in Presentation/Utilities or Infrastructure and call during startup.
+
+Notes & Diagram Tips
+
+- Open this file in a text editor or Word. To visually represent it in Word: select the text tree and use Insert -> SmartArt -> Hierarchy/Organization Chart or manually create boxes and connectors.
+- Keep migrations in the Infrastructure project for data-layer cohesion.
+
+End of detailed diagram.
