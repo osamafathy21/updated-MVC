@@ -14,6 +14,6 @@ namespace WebApplication1.Domain.Entities
 
         // Navigation properties
         public Department Department { get; set; } = default!;
-        public ICollection<Course> Courses { get; set; } = new List<Course>(); // Many-to-Many via CourseInstructor
+        public ICollection<CourseInstructor> CourseInstructors { get; set; } = new List<CourseInstructor>();
     }
 }

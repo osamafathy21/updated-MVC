@@ -1,31 +1,35 @@
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using Microsoft.EntityFrameworkCore;
-using WebApplication1.Domain.Repositories;
 using WebApplication1.Infrastructure.Persistence;
-using WebApplication1.Infrastructure.Identity;
+using WebApplication1.Domain.Entities;
+using WebApplication1.Domain.Repositories;
 using WebApplication1.Infrastructure.Repositories;
+using Microsoft.AspNetCore.Identity;
+using WebApplication1.Infrastructure.Identity;
 
-namespace WebApplication1.Infrastructure.ServiceRegistration
+namespace WebApplication1.Infrastructure
 {
     public static class InfrastructureServiceRegistration
     {
         public static IServiceCollection AddInfrastructureServices(this IServiceCollection services, IConfiguration configuration)
         {
-            // 1. Configure DbContext
+            // DbContext
             services.AddDbContext<AppDbContext>(options =>
-                options.UseSqlServer(configuration.GetConnectionString("DefaultConnection")));
+                options.UseSqlServer(configuration.GetConnectionString("DefaultConnection"))
+            );
 
-            // 2. Configure Identity
-            services.AddIdentityCore<ApplicationUser>(options => { })
-                  .AddRoles<ApplicationRole>()
-                  .AddEntityFrameworkStores<AppDbContext>();
+            // Identity - registers authentication schemes and cookie handlers
+            services.AddIdentity<ApplicationUser, ApplicationRole>(options => { })
+                .AddEntityFrameworkStores<AppDbContext>()
+                .AddDefaultTokenProviders();
 
-            // 3. Register Repositories and Unit of Work
+            // Repositories + UoW
             services.AddScoped(typeof(IRepository<>), typeof(GenericRepository<>));
             services.AddScoped<IUnitOfWork, UnitOfWork>();
 
             return services;
         }
     }
+
 }

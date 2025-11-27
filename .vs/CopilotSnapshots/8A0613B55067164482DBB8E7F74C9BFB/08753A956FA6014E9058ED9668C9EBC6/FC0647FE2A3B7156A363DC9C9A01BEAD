@@ -1,0 +1,49 @@
+﻿@model IEnumerable<WebApplication1.Application.Features.Instructors.InstructorDto>
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{
+ ViewData["Title"] = "Instructors";
+}
+
+<h2 class="mb-3 text-primary">All Instructors</h2>
+@if (!User.IsInRole("Student") && !User.IsInRole("Instructor"))
+{
+ <div class="mb-3 text-end">
+ <a asp-action="Add" class="btn btn-primary mb-3">➕ Add New Instructor</a>
+ </div>
+}
+
+<table class="table table-bordered table-striped align-middle">
+ <thead class="table-dark">
+ <tr>
+ <th>ID</th>
+ <th>Name</th>
+ <th>Hire Date</th>
+ <th>Department</th>
+ @if (!User.IsInRole("Student") && !User.IsInRole("Instructor"))
+ {
+ <th>Actions</th>
+ }
+ </tr>
+ </thead>
+ <tbody>
+ @foreach (var ins in Model)
+ {
+ <tr id="row-@ins.Id">
+ <td>@ins.Id</td>
+ <td>@ins.FullName</td>
+ <td>@ins.HireDate.ToShortDateString()</td>
+ <td>@ins.DepartmentName</td>
+ @if (!User.IsInRole("Student") && !User.IsInRole("Instructor"))
+ {
+ <td>
+ <a asp-action="Edit" asp-route-id="@ins.Id" class="btn btn-warning btn-sm">Edit</a>
+ <form asp-action="Delete" asp-route-id="@ins.Id" method="post" class="d-inline">
+ <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure?');">Delete</button>
+ </form>
+ </td>
+ }
+ </tr>
+ }
+ </tbody>
+</table>

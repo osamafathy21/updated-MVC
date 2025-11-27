@@ -1,0 +1,47 @@
+﻿@model IEnumerable<WebApplication1.Application.Features.Students.StudentDto>
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{
+ ViewData["Title"] = "Students";
+}
+
+<h2 class="mb-4">Students</h2>
+
+<p class="mb-3">
+ <a asp-action="Add" class="btn btn-primary">Add New Student</a>
+</p>
+
+@if (Model == null || !Model.Any())
+{
+ <div class="alert alert-info">No students found.</div>
+}
+else
+{
+ <table class="table table-striped table-bordered">
+ <thead class="table-dark">
+ <tr>
+ <th>Id</th>
+ <th>Full Name</th>
+ <th>Enrollment Date</th>
+ <th>Actions</th>
+ </tr>
+ </thead>
+ <tbody>
+ @foreach (var s in Model)
+ {
+ <tr>
+ <td>@s.Id</td>
+ <td>@s.FullName</td>
+ <td>@s.EnrollmentDate.ToShortDateString()</td>
+ <td>
+ <a asp-action="Details" asp-route-id="@s.Id" class="btn btn-sm btn-info">Details</a>
+ <a asp-action="Edit" asp-route-id="@s.Id" class="btn btn-sm btn-warning ms-1">Edit</a>
+ <form asp-action="Delete" asp-route-id="@s.Id" method="post" class="d-inline ms-1" onsubmit="return confirm('Are you sure?');">
+ <button type="submit" class="btn btn-sm btn-danger">Delete</button>
+ </form>
+ </td>
+ </tr>
+ }
+ </tbody>
+ </table>
+}

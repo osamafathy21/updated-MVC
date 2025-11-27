@@ -13,7 +13,9 @@ namespace WebApplication1.Domain.Entities
         
         // Navigation properties
         public Department Department { get; set; } = default!;
-        public ICollection<Instructor> Instructors { get; set; } = new List<Instructor>(); 
+        public ICollection<Grade> Grades { get; set; } = new List<Grade>();
+
+        public ICollection<CourseInstructor> CourseInstructors { get; set; } = new List<CourseInstructor>();
         public ICollection<Enrollment> Enrollments { get; set; } = new List<Enrollment>();
     }
 }

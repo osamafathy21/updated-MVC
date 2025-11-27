@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\New folder\\WebApplication1.CQRS\\src\\Presentation\\WebApplication1.Presentation.csproj": {}
+    "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\WebApplication1.Presentation.csproj": {}
   },
   "projects": {
-    "D:\\New folder\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj": {
+    "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\New folder\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj",
+        "projectUniqueName": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj",
         "projectName": "WebApplication1.Application",
-        "projectPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj",
+        "projectPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj",
         "packagesPath": "C:\\Users\\20102\\.nuget\\packages\\",
-        "outputPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Application\\obj\\",
+        "outputPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,8 +32,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\New folder\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj": {
-                "projectPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj"
+              "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj": {
+                "projectPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj"
               }
             }
           }
@@ -91,14 +91,14 @@
         }
       }
     },
-    "D:\\New folder\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj": {
+    "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\New folder\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj",
+        "projectUniqueName": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj",
         "projectName": "WebApplication1.Domain",
-        "projectPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj",
+        "projectPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj",
         "packagesPath": "C:\\Users\\20102\\.nuget\\packages\\",
-        "outputPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Domain\\obj\\",
+        "outputPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -162,14 +162,14 @@
         }
       }
     },
-    "D:\\New folder\\WebApplication1.CQRS\\src\\Infrastructure\\WebApplication1.Infrastructure.csproj": {
+    "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\WebApplication1.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\New folder\\WebApplication1.CQRS\\src\\Infrastructure\\WebApplication1.Infrastructure.csproj",
+        "projectUniqueName": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\WebApplication1.Infrastructure.csproj",
         "projectName": "WebApplication1.Infrastructure",
-        "projectPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Infrastructure\\WebApplication1.Infrastructure.csproj",
+        "projectPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\WebApplication1.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\20102\\.nuget\\packages\\",
-        "outputPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Infrastructure\\obj\\",
+        "outputPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -190,8 +190,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\New folder\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj": {
-                "projectPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj"
+              "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj": {
+                "projectPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\WebApplication1.Domain.csproj"
               }
             }
           }
@@ -220,7 +220,25 @@
               "target": "Package",
               "version": "[12.0.0, )"
             },
+            "Microsoft.AspNetCore.Authentication": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            },
+            "Microsoft.AspNetCore.Authentication.Cookies": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            },
+            "Microsoft.AspNetCore.Identity": {
+              "target": "Package",
+              "version": "[2.3.1, )"
+            },
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0-preview.2.24128.4, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
               "target": "Package",
               "version": "[9.0.0-preview.2.24128.4, )"
             },
@@ -230,7 +248,7 @@
             },
             "Microsoft.Extensions.Configuration.Abstractions": {
               "target": "Package",
-              "version": "[9.0.0-preview.2.24128.5, )"
+              "version": "[9.0.0, )"
             },
             "Microsoft.Extensions.Identity.Core": {
               "target": "Package",
@@ -257,14 +275,14 @@
         }
       }
     },
-    "D:\\New folder\\WebApplication1.CQRS\\src\\Presentation\\WebApplication1.Presentation.csproj": {
+    "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\WebApplication1.Presentation.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\New folder\\WebApplication1.CQRS\\src\\Presentation\\WebApplication1.Presentation.csproj",
+        "projectUniqueName": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\WebApplication1.Presentation.csproj",
         "projectName": "WebApplication1.Presentation",
-        "projectPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Presentation\\WebApplication1.Presentation.csproj",
+        "projectPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\WebApplication1.Presentation.csproj",
         "packagesPath": "C:\\Users\\20102\\.nuget\\packages\\",
-        "outputPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Presentation\\obj\\",
+        "outputPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -285,11 +303,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\New folder\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj": {
-                "projectPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj"
+              "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj": {
+                "projectPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj"
               },
-              "D:\\New folder\\WebApplication1.CQRS\\src\\Infrastructure\\WebApplication1.Infrastructure.csproj": {
-                "projectPath": "D:\\New folder\\WebApplication1.CQRS\\src\\Infrastructure\\WebApplication1.Infrastructure.csproj"
+              "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\WebApplication1.Infrastructure.csproj": {
+                "projectPath": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\WebApplication1.Infrastructure.csproj"
               }
             }
           }

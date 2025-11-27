@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "eIwksb3StoE=",
+  "dgSpecHash": "lihIPq9FV9w=",
   "success": true,
-  "projectFilePath": "D:\\New folder\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj",
+  "projectFilePath": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\WebApplication1.Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\20102\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\20102\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",

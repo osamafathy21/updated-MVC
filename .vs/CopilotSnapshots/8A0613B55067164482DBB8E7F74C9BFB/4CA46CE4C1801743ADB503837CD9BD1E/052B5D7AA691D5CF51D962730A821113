@@ -1,0 +1,12 @@
+﻿using MediatR;
+using AutoMapper;
+using WebApplication1.Domain.Entities;
+using WebApplication1.Domain.Repositories;
+
+// This file was reorganized. Commands for Departments are now under Commands/CreateDepartment, Commands/UpdateDepartment, Commands/DeleteDepartment.
+// Keep this file to avoid breaking references; consider removing after updating references to new locations.
+
+namespace WebApplication1.Application.Features.Departments.Commands
+{
+    // Placeholder - use the commands in subfolders.
+}

@@ -9,9 +9,12 @@ namespace WebApplication1.Domain.Entities
         // Foreign Keys
         public int CourseId { get; set; }
         public int StudentId { get; set; }
-
+        
         // Navigation properties
         public Course Course { get; set; } = default!;
         public Student Student { get; set; } = default!;
+
+        // Grades collection
+        public ICollection<Grade> Grades { get; set; } = new List<Grade>();
     }
 }

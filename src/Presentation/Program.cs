@@ -1,9 +1,10 @@
 using WebApplication1.Application.ServiceRegistration;
-using WebApplication1.Infrastructure.ServiceRegistration;
 using WebApplication1.Presentation.Middlewares;
 using WebApplication1.Infrastructure.Identity;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using WebApplication1.Infrastructure;
+
 using WebApplication1.Infrastructure.Persistence;
 using WebApplication1.Presentation.Utilities;
 using Serilog;
@@ -66,7 +67,7 @@ try
     app.UseStaticFiles();
 
     // Custom Exception Handling Middleware
-    app.UseExceptionHandlingMiddleware();
+    WebApplication1.Presentation.Middlewares.MiddlewareExtensions.UseExceptionHandlingMiddleware(app);
 
     app.UseRouting();
 

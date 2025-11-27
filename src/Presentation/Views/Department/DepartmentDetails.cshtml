@@ -1,0 +1,16 @@
+﻿@model WebApplication1.Models.Department
+@{
+    ViewData["Title"] = "Department Details";
+}
+
+<h2>@Model.Name</h2>
+<div class="card p-3 mb-3" style="max-width:600px;">
+    <p><strong>ID:</strong> @Model.Id</p>
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Manager:</strong> @Model.Manager</p>
+    <p><strong>Location:</strong> @Model.Location</p>
+    <p><strong>Branch:</strong> @Model.Branch</p>
+    <p><strong>Courses:</strong> @Model.Courses.Count</p>
+    <p><strong>Instructors:</strong> @Model.Instructors.Count</p>
+</div>
+

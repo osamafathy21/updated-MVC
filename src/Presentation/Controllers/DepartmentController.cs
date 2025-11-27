@@ -6,7 +6,6 @@ using WebApplication1.Application.Features.Departments.Queries;
 
 namespace WebApplication1.Presentation.Controllers
 {
-    [Authorize(Roles = "Admin")] // Only Admin can manage Departments
     public class DepartmentController : Controller
     {
         private readonly IMediator _mediator;
@@ -16,6 +15,8 @@ namespace WebApplication1.Presentation.Controllers
             _mediator = mediator;
         }
 
+        // GET: /Department or /Department/Index - any authenticated user
+        [Authorize]
         public async Task<IActionResult> Index()
         {
             var query = new GetAllDepartmentsQuery();
@@ -23,6 +24,23 @@ namespace WebApplication1.Presentation.Controllers
             return View(departments);
         }
 
+        // Compatibility: support old GetAll links
+        [Authorize]
+        public IActionResult GetAll()
+        {
+            return RedirectToAction(nameof(Index));
+        }
+
+        // Details available to authenticated users
+        [Authorize]
+        public async Task<IActionResult> Details(int id)
+        {
+            var dto = await _mediator.Send(new GetDepartmentByIdQuery { Id = id });
+            return View(dto);
+        }
+
+        // Create/Edit/Delete restricted to Admin
+        [Authorize(Roles = "Admin")]
         public IActionResult Create()
         {
             return View();
@@ -30,6 +48,7 @@ namespace WebApplication1.Presentation.Controllers
 
         [HttpPost]
         [ValidateAntiForgeryToken]
+        [Authorize(Roles = "Admin")]
         public async Task<IActionResult> Create(CreateDepartmentCommand command)
         {
             if (!ModelState.IsValid) return View(command);
@@ -37,6 +56,7 @@ namespace WebApplication1.Presentation.Controllers
             return RedirectToAction(nameof(Index));
         }
 
+        [Authorize(Roles = "Admin")]
         public async Task<IActionResult> Edit(int id)
         {
             var dto = await _mediator.Send(new GetDepartmentByIdQuery { Id = id });
@@ -46,6 +66,7 @@ namespace WebApplication1.Presentation.Controllers
 
         [HttpPost]
         [ValidateAntiForgeryToken]
+        [Authorize(Roles = "Admin")]
         public async Task<IActionResult> Edit(int id, UpdateDepartmentCommand command)
         {
             if (id != command.Id || !ModelState.IsValid) return View(command);
@@ -53,14 +74,9 @@ namespace WebApplication1.Presentation.Controllers
             return RedirectToAction(nameof(Index));
         }
 
-        public async Task<IActionResult> Details(int id)
-        {
-            var dto = await _mediator.Send(new GetDepartmentByIdQuery { Id = id });
-            return View(dto);
-        }
-
         [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]
+        [Authorize(Roles = "Admin")]
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
             await _mediator.Send(new DeleteDepartmentCommand { Id = id });

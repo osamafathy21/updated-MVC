@@ -1,0 +1,4 @@
+﻿@using WebApplication1.Application
+@using WebApplication1.Domain.Entities
+@using WebApplication1.Infrastructure.Identity
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers

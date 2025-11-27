@@ -1,0 +1,1515 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MVC\\WebApplication1.CQRS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\courses\\commands\\updatecoursecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\courses\\commands\\updatecoursecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\courses\\commands\\createcoursecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\courses\\commands\\createcoursecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\courses\\commands\\updatecourse\\updatecoursecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\courses\\commands\\updatecourse\\updatecoursecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\courses\\commands\\createcourse\\createcoursecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\courses\\commands\\createcourse\\createcoursecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\courses\\commands\\icoursecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\courses\\commands\\icoursecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\controllers\\gradecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\controllers\\gradecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\departments\\queries\\departmentqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\departments\\queries\\departmentqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\common\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\common\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\departments\\commands\\createdepartment\\createdepartmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\departments\\commands\\createdepartment\\createdepartmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\utilities\\identityinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\utilities\\identityinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\courses\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\courses\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\course\\_courseformpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\course\\_courseformpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\students\\queries\\studentqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\students\\queries\\studentqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\shared\\_headerpartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\shared\\_headerpartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C968602E-0F51-4E20-8BE4-E8AE975F287E}|src\\Infrastructure\\WebApplication1.Infrastructure.csproj|d:\\mvc\\webapplication1.cqrs\\src\\infrastructure\\serviceregistration\\infrastructureserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C968602E-0F51-4E20-8BE4-E8AE975F287E}|src\\Infrastructure\\WebApplication1.Infrastructure.csproj|solutionrelative:src\\infrastructure\\serviceregistration\\infrastructureserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\instructor\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\instructor\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\department\\departmentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\department\\departmentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|d:\\mvc\\webapplication1.cqrs\\src\\domain\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|solutionrelative:src\\domain\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|d:\\mvc\\webapplication1.cqrs\\src\\domain\\entities\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|solutionrelative:src\\domain\\entities\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|d:\\mvc\\webapplication1.cqrs\\src\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|solutionrelative:src\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|d:\\mvc\\webapplication1.cqrs\\src\\domain\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|solutionrelative:src\\domain\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|d:\\mvc\\webapplication1.cqrs\\src\\domain\\entities\\courseinstructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|solutionrelative:src\\domain\\entities\\courseinstructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\instructor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\instructor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\course\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\course\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\course\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\course\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C968602E-0F51-4E20-8BE4-E8AE975F287E}|src\\Infrastructure\\WebApplication1.Infrastructure.csproj|d:\\mvc\\webapplication1.cqrs\\src\\infrastructure\\migrations\\20251125235228_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C968602E-0F51-4E20-8BE4-E8AE975F287E}|src\\Infrastructure\\WebApplication1.Infrastructure.csproj|solutionrelative:src\\infrastructure\\migrations\\20251125235228_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C968602E-0F51-4E20-8BE4-E8AE975F287E}|src\\Infrastructure\\WebApplication1.Infrastructure.csproj|d:\\mvc\\webapplication1.cqrs\\src\\infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C968602E-0F51-4E20-8BE4-E8AE975F287E}|src\\Infrastructure\\WebApplication1.Infrastructure.csproj|solutionrelative:src\\infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|d:\\mvc\\webapplication1.cqrs\\src\\domain\\entities\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|solutionrelative:src\\domain\\entities\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|d:\\mvc\\webapplication1.cqrs\\src\\domain\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F5B8B2-9144-4F7E-84A9-5E170431F444}|src\\Domain\\WebApplication1.Domain.csproj|solutionrelative:src\\domain\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C968602E-0F51-4E20-8BE4-E8AE975F287E}|src\\Infrastructure\\WebApplication1.Infrastructure.csproj|d:\\mvc\\webapplication1.cqrs\\src\\infrastructure\\designtime\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C968602E-0F51-4E20-8BE4-E8AE975F287E}|src\\Infrastructure\\WebApplication1.Infrastructure.csproj|solutionrelative:src\\infrastructure\\designtime\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\course\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\course\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\student\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\student\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\student\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\student\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\instructor\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\instructor\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\enrollment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\enrollment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|d:\\mvc\\webapplication1.cqrs\\src\\presentation\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEB64769-D1CC-4030-B01E-F3A3636E0CEC}|src\\Presentation\\WebApplication1.Presentation.csproj|solutionrelative:src\\presentation\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\departments\\commands\\updatedepartment\\updatedepartmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\departments\\commands\\updatedepartment\\updatedepartmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\departments\\commands\\deletedepartment\\deletedepartmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\departments\\commands\\deletedepartment\\deletedepartmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\students\\commands\\createstudent\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\students\\commands\\createstudent\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\students\\commands\\updatestudent\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\students\\commands\\updatestudent\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\students\\commands\\deletestudent\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\students\\commands\\deletestudent\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\courses\\commands\\deletecourse\\deletecoursecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\courses\\commands\\deletecourse\\deletecoursecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\instructors\\commands\\createinstructor\\createinstructorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\instructors\\commands\\createinstructor\\createinstructorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\instructors\\commands\\updateinstructor\\updateinstructorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\instructors\\commands\\updateinstructor\\updateinstructorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\instructors\\commands\\deleteinstructor\\deleteinstructorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\instructors\\commands\\deleteinstructor\\deleteinstructorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\enrollments\\commands\\createenrollment\\createenrollmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\enrollments\\commands\\createenrollment\\createenrollmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\enrollments\\commands\\updateenrollment\\updateenrollmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\enrollments\\commands\\updateenrollment\\updateenrollmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\enrollments\\commands\\deleteenrollment\\deleteenrollmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\enrollments\\commands\\deleteenrollment\\deleteenrollmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\grades\\commands\\creategrade\\creategradecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\grades\\commands\\creategrade\\creategradecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\grades\\commands\\updategrade\\updategradecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\grades\\commands\\updategrade\\updategradecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\grades\\commands\\deletegrade\\deletegradecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\grades\\commands\\deletegrade\\deletegradecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\instructors\\commands\\createinstructor\\createinstructorcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\instructors\\commands\\createinstructor\\createinstructorcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\instructors\\commands\\updateinstructor\\updateinstructorcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\instructors\\commands\\updateinstructor\\updateinstructorcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\students\\commands\\createstudent\\createstudentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\students\\commands\\createstudent\\createstudentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\students\\commands\\updatestudent\\updatestudentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\students\\commands\\updatestudent\\updatestudentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\departments\\commands\\createdepartment\\createdepartmentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\departments\\commands\\createdepartment\\createdepartmentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\departments\\commands\\updatedepartment\\updatedepartmentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\departments\\commands\\updatedepartment\\updatedepartmentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\departments\\commands\\deletedepartment\\deletedepartmentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\departments\\commands\\deletedepartment\\deletedepartmentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\students\\commands\\deletestudent\\deletestudentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\students\\commands\\deletestudent\\deletestudentcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|d:\\mvc\\webapplication1.cqrs\\src\\application\\features\\instructors\\commands\\deleteinstructor\\deleteinstructorcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608A0058-0FE7-49D5-B63E-2DAA2827ED17}|src\\Application\\WebApplication1.Application.csproj|solutionrelative:src\\application\\features\\instructors\\commands\\deleteinstructor\\deleteinstructorcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "UpdateInstructorCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\UpdateInstructor\\UpdateInstructorCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Instructors\\Commands\\UpdateInstructor\\UpdateInstructorCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\UpdateInstructor\\UpdateInstructorCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Instructors\\Commands\\UpdateInstructor\\UpdateInstructorCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:30:55.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "CreateInstructorCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\CreateInstructor\\CreateInstructorCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Instructors\\Commands\\CreateInstructor\\CreateInstructorCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\CreateInstructor\\CreateInstructorCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Instructors\\Commands\\CreateInstructor\\CreateInstructorCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:30:41.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateCourseCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\UpdateCourseCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Courses\\Commands\\UpdateCourseCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\UpdateCourseCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Courses\\Commands\\UpdateCourseCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:28:02.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "DeleteInstructorCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\DeleteInstructor\\DeleteInstructorCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Instructors\\Commands\\DeleteInstructor\\DeleteInstructorCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\DeleteInstructor\\DeleteInstructorCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Instructors\\Commands\\DeleteInstructor\\DeleteInstructorCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:32:16.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "DeleteStudentCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\DeleteStudent\\DeleteStudentCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Students\\Commands\\DeleteStudent\\DeleteStudentCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\DeleteStudent\\DeleteStudentCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Students\\Commands\\DeleteStudent\\DeleteStudentCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:32:04.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "DeleteDepartmentCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\DeleteDepartment\\DeleteDepartmentCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Departments\\Commands\\DeleteDepartment\\DeleteDepartmentCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\DeleteDepartment\\DeleteDepartmentCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Departments\\Commands\\DeleteDepartment\\DeleteDepartmentCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:31:51.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "UpdateDepartmentCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\UpdateDepartment\\UpdateDepartmentCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Departments\\Commands\\UpdateDepartment\\UpdateDepartmentCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\UpdateDepartment\\UpdateDepartmentCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Departments\\Commands\\UpdateDepartment\\UpdateDepartmentCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:31:42.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "CreateDepartmentCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\CreateDepartment\\CreateDepartmentCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Departments\\Commands\\CreateDepartment\\CreateDepartmentCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\CreateDepartment\\CreateDepartmentCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Departments\\Commands\\CreateDepartment\\CreateDepartmentCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:31:32.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "UpdateStudentCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\UpdateStudent\\UpdateStudentCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Students\\Commands\\UpdateStudent\\UpdateStudentCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\UpdateStudent\\UpdateStudentCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Students\\Commands\\UpdateStudent\\UpdateStudentCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:31:22.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "CreateStudentCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\CreateStudent\\CreateStudentCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Students\\Commands\\CreateStudent\\CreateStudentCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\CreateStudent\\CreateStudentCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Students\\Commands\\CreateStudent\\CreateStudentCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:31:09.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateCourseCommandValidator.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\CreateCourseCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Courses\\Commands\\CreateCourseCommandValidator.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\CreateCourseCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Courses\\Commands\\CreateCourseCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:05:23.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICourseCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\ICourseCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Courses\\Commands\\ICourseCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\ICourseCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Courses\\Commands\\ICourseCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:19:24.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateCourseCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\CreateCourse\\CreateCourseCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Courses\\Commands\\CreateCourse\\CreateCourseCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\CreateCourse\\CreateCourseCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Courses\\Commands\\CreateCourse\\CreateCourseCommand.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:57:58.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateCourseCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\UpdateCourse\\UpdateCourseCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Courses\\Commands\\UpdateCourse\\UpdateCourseCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\UpdateCourse\\UpdateCourseCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Courses\\Commands\\UpdateCourse\\UpdateCourseCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:58:13.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GradeController.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\GradeController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\GradeController.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\GradeController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\GradeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:59:41.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EnrollmentController.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\EnrollmentController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\EnrollmentController.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\EnrollmentController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\EnrollmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:58:57.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DepartmentQueries.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Queries\\DepartmentQueries.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Departments\\Queries\\DepartmentQueries.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Queries\\DepartmentQueries.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Departments\\Queries\\DepartmentQueries.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:24:12.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Common\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Common\\Mappings\\MappingProfile.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Common\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "src\\Application\\Common\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:10:13.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateDepartmentCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\CreateDepartment\\CreateDepartmentCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Departments\\Commands\\CreateDepartment\\CreateDepartmentCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\CreateDepartment\\CreateDepartmentCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Departments\\Commands\\CreateDepartment\\CreateDepartmentCommand.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAtwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:55:58.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T11:12:26.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "UpdateDepartmentCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\UpdateDepartment\\UpdateDepartmentCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Departments\\Commands\\UpdateDepartment\\UpdateDepartmentCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\UpdateDepartment\\UpdateDepartmentCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Departments\\Commands\\UpdateDepartment\\UpdateDepartmentCommand.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIBJwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:56:13.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CreateStudentCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Students\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Students\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIBJwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:57:07.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "DeleteGradeCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Grades\\Commands\\DeleteGrade\\DeleteGradeCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Grades\\Commands\\DeleteGrade\\DeleteGradeCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Grades\\Commands\\DeleteGrade\\DeleteGradeCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Grades\\Commands\\DeleteGrade\\DeleteGradeCommand.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIBJwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:01:26.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "UpdateGradeCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Grades\\Commands\\UpdateGrade\\UpdateGradeCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Grades\\Commands\\UpdateGrade\\UpdateGradeCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Grades\\Commands\\UpdateGrade\\UpdateGradeCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Grades\\Commands\\UpdateGrade\\UpdateGradeCommand.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAIBJwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:01:05.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "CreateGradeCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Grades\\Commands\\CreateGrade\\CreateGradeCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Grades\\Commands\\CreateGrade\\CreateGradeCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Grades\\Commands\\CreateGrade\\CreateGradeCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Grades\\Commands\\CreateGrade\\CreateGradeCommand.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIBJwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:00:44.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "DeleteEnrollmentCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Enrollments\\Commands\\DeleteEnrollment\\DeleteEnrollmentCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Enrollments\\Commands\\DeleteEnrollment\\DeleteEnrollmentCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Enrollments\\Commands\\DeleteEnrollment\\DeleteEnrollmentCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Enrollments\\Commands\\DeleteEnrollment\\DeleteEnrollmentCommand.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIBJwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:00:17.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "UpdateEnrollmentCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Enrollments\\Commands\\UpdateEnrollment\\UpdateEnrollmentCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Enrollments\\Commands\\UpdateEnrollment\\UpdateEnrollmentCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Enrollments\\Commands\\UpdateEnrollment\\UpdateEnrollmentCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Enrollments\\Commands\\UpdateEnrollment\\UpdateEnrollmentCommand.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIBJwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:00:02.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "CreateEnrollmentCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Enrollments\\Commands\\CreateEnrollment\\CreateEnrollmentCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Enrollments\\Commands\\CreateEnrollment\\CreateEnrollmentCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Enrollments\\Commands\\CreateEnrollment\\CreateEnrollmentCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Enrollments\\Commands\\CreateEnrollment\\CreateEnrollmentCommand.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAIBJwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:59:43.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "DeleteInstructorCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\DeleteInstructor\\DeleteInstructorCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Instructors\\Commands\\DeleteInstructor\\DeleteInstructorCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\DeleteInstructor\\DeleteInstructorCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Instructors\\Commands\\DeleteInstructor\\DeleteInstructorCommand.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIBJwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:59:26.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "UpdateInstructorCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\UpdateInstructor\\UpdateInstructorCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Instructors\\Commands\\UpdateInstructor\\UpdateInstructorCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\UpdateInstructor\\UpdateInstructorCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Instructors\\Commands\\UpdateInstructor\\UpdateInstructorCommand.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAIBJwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:59:02.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "CreateInstructorCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\CreateInstructor\\CreateInstructorCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Instructors\\Commands\\CreateInstructor\\CreateInstructorCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Instructors\\Commands\\CreateInstructor\\CreateInstructorCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Instructors\\Commands\\CreateInstructor\\CreateInstructorCommand.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAIBJwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:58:47.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "DeleteCourseCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\DeleteCourse\\DeleteCourseCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Courses\\Commands\\DeleteCourse\\DeleteCourseCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\Commands\\DeleteCourse\\DeleteCourseCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Courses\\Commands\\DeleteCourse\\DeleteCourseCommand.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAEBVwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:58:26.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "DeleteStudentCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Students\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Students\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIBJwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:57:41.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "UpdateStudentCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\UpdateStudent\\UpdateStudentCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Students\\Commands\\UpdateStudent\\UpdateStudentCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Commands\\UpdateStudent\\UpdateStudentCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Students\\Commands\\UpdateStudent\\UpdateStudentCommand.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAIBJwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:57:22.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "DeleteDepartmentCommand.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\DeleteDepartment\\DeleteDepartmentCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Departments\\Commands\\DeleteDepartment\\DeleteDepartmentCommand.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Departments\\Commands\\DeleteDepartment\\DeleteDepartmentCommand.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Departments\\Commands\\DeleteDepartment\\DeleteDepartmentCommand.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIBJwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:56:29.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IdentityInitializer.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Utilities\\IdentityInitializer.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Utilities\\IdentityInitializer.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Utilities\\IdentityInitializer.cs",
+              "RelativeToolTip": "src\\Presentation\\Utilities\\IdentityInitializer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:47:14.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\CourseDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Courses\\CourseDto.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Courses\\CourseDto.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Courses\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:44:57.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_CourseFormPartial.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Course\\_CourseFormPartial.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Course\\_CourseFormPartial.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Course\\_CourseFormPartial.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Course\\_CourseFormPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T12:12:17.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Department\\Create.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Department\\Create.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Department\\Create.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Department\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T11:07:36.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Models\\Course.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\Course.cs",
+              "RelativeToolTip": "src\\Presentation\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:45:44.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:01:26.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Department\\Details.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Department\\Details.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Department\\Details.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Department\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T11:12:55.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "InstructorController.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\InstructorController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\InstructorController.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\InstructorController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\InstructorController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:57:41.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Instructor\\Add.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Instructor\\Add.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Instructor\\Add.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Instructor\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T10:58:32.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Enrollment\\Index.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Enrollment\\Index.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Enrollment\\Index.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Enrollment\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T10:59:21.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StudentQueries.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Queries\\StudentQueries.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Features\\Students\\Queries\\StudentQueries.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Application\\Features\\Students\\Queries\\StudentQueries.cs",
+              "RelativeToolTip": "src\\Application\\Features\\Students\\Queries\\StudentQueries.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAA4wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:06:24.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:09:07.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Student\\Add.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Student\\Add.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Student\\Add.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Student\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T10:09:23.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Student\\Edit.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Student\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T10:09:54.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:51:48.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Department\\Index.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAIBJwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T09:51:14.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAIAzwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:21:12.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_HeaderPartialView.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Shared\\_HeaderPartialView.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Shared\\_HeaderPartialView.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Shared\\_HeaderPartialView.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Shared\\_HeaderPartialView.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:50:29.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T09:21:25.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAIBJwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T09:32:26.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "InfrastructureServiceRegistration.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\ServiceRegistration\\InfrastructureServiceRegistration.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\ServiceRegistration\\InfrastructureServiceRegistration.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\ServiceRegistration\\InfrastructureServiceRegistration.cs",
+              "RelativeToolTip": "src\\Infrastructure\\ServiceRegistration\\InfrastructureServiceRegistration.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:04:48.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Program.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Program.cs",
+              "RelativeToolTip": "src\\Presentation\\Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAACYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:23:07.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GetAll.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Instructor\\GetAll.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Instructor\\GetAll.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Instructor\\GetAll.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Instructor\\GetAll.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAASwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:59:55.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Presentation\\appsettings.json",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\appsettings.json",
+              "RelativeToolTip": "src\\Presentation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T23:19:06.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAASwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:59:49.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Student.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Student.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:56:05.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Department.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Department.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:56:03.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Instructor.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Instructor.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Instructor.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\Instructor.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:42:38.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Course.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Course.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\Course.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:42:27.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DepartmentDetails.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Department\\DepartmentDetails.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Department\\DepartmentDetails.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Department\\DepartmentDetails.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Department\\DepartmentDetails.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:49:06.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CourseInstructor.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\CourseInstructor.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\CourseInstructor.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\CourseInstructor.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\CourseInstructor.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:55:59.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Student\\Details.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAE8AAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:55:48.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "StudentCourse.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\StudentCourse.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Models\\StudentCourse.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\StudentCourse.cs",
+              "RelativeToolTip": "src\\Presentation\\Models\\StudentCourse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:55:27.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Instructor\\Details.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Instructor\\Details.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Instructor\\Details.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Instructor\\Details.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAWwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:52:36.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\Instructor.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Models\\Instructor.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\Instructor.cs",
+              "RelativeToolTip": "src\\Presentation\\Models\\Instructor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:47:00.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Models\\Student.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\Student.cs",
+              "RelativeToolTip": "src\\Presentation\\Models\\Student.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:45:31.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Course\\Add.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Course\\Add.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Course\\Add.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Course\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:52:35.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "getall.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Course\\getall.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Course\\getall.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Course\\getall.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Course\\getall.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAABRwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:49:19.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "getall.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Student\\getall.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Student\\getall.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Student\\getall.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Student\\getall.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAABRwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:49:33.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Course\\Edit.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Course\\Edit.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Course\\Edit.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Course\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:48:46.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:42:17.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:41:18.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "src\\Presentation\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "src\\Presentation\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAABRwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T08:40:47.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA5wB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T00:09:49.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Viewmodels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Viewmodels\\RegisterViewModel.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Viewmodels\\RegisterViewModel.cs",
+              "RelativeToolTip": "src\\Presentation\\Viewmodels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIBXwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:48:36.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Viewmodels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Viewmodels\\LoginViewModel.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Viewmodels\\LoginViewModel.cs",
+              "RelativeToolTip": "src\\Presentation\\Viewmodels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:48:28.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Models\\Department.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\Department.cs",
+              "RelativeToolTip": "src\\Presentation\\Models\\Department.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIBXwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:47:09.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Presentation\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "src\\Presentation\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:45:55.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20251125235228_Initial.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\Migrations\\20251125235228_Initial.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Migrations\\20251125235228_Initial.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\Migrations\\20251125235228_Initial.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Migrations\\20251125235228_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:52:29.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:36:57.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Grade.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Grade.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Grade.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Grade.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\Grade.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:47:55.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Enrollment.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Enrollment.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Domain\\Entities\\Enrollment.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\Enrollment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:38:38.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\DesignTime\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\DesignTime\\AppDbContextFactory.cs",
+              "ToolTip": "D:\\MVC\\WebApplication1.CQRS\\src\\Infrastructure\\DesignTime\\AppDbContextFactory.cs",
+              "RelativeToolTip": "src\\Infrastructure\\DesignTime\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:19:28.623Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

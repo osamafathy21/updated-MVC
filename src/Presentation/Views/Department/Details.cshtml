@@ -1,0 +1,15 @@
+@model WebApplication1.Application.Features.Departments.DepartmentDto
+@{
+ ViewData["Title"] = "Department Details";
+}
+
+<h2>@Model.Name</h2>
+<div class="card p-3 mb-3" style="max-width:600px;">
+ <p><strong>ID:</strong> @Model.Id</p>
+ <p><strong>Name:</strong> @Model.Name</p>
+ <p><strong>Manager:</strong> @Model.Manager</p>
+</div>
+
+<p>
+ <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</p>

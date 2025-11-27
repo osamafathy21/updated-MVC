@@ -1,0 +1,89 @@
+﻿using System;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Infrastructure;
+using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
+using WebApplication1.Infrastructure.Persistence;
+
+#nullable disable
+
+namespace WebApplication1.Infrastructure.Migrations
+{
+ [DbContext(typeof(AppDbContext))]
+ partial class WebApplication1InfrastructureModelSnapshot : ModelSnapshot
+ {
+ protected override void BuildModel(ModelBuilder modelBuilder)
+ {
+ modelBuilder
+ .HasAnnotation("ProductVersion", "9.0.0-preview.2.24128.4");
+
+ modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
+ {
+ b.Property<string>("Id").HasColumnType("nvarchar(450)");
+ b.Property<string>("Name").HasMaxLength(256).HasColumnType("nvarchar(256)");
+ b.Property<string>("NormalizedName").HasMaxLength(256).HasColumnType("nvarchar(256)");
+ b.Property<string>("ConcurrencyStamp").HasColumnType("nvarchar(max)");
+ b.HasKey("Id");
+ b.HasIndex("NormalizedName").IsUnique().HasFilter("[NormalizedName] IS NOT NULL");
+ b.ToTable("AspNetRoles");
+ });
+
+ modelBuilder.Entity("WebApplication1.Infrastructure.Identity.ApplicationUser", b =>
+ {
+ b.Property<string>("Id").HasColumnType("nvarchar(450)");
+ b.Property<string>("UserName").HasMaxLength(256).HasColumnType("nvarchar(256)");
+ b.Property<string>("NormalizedUserName").HasMaxLength(256).HasColumnType("nvarchar(256)");
+ b.Property<string>("Email").HasMaxLength(256).HasColumnType("nvarchar(256)");
+ b.Property<string>("NormalizedEmail").HasMaxLength(256).HasColumnType("nvarchar(256)");
+ b.Property<bool>("EmailConfirmed").HasColumnType("bit");
+ b.Property<string>("PasswordHash").HasColumnType("nvarchar(max)");
+ b.Property<string>("SecurityStamp").HasColumnType("nvarchar(max)");
+ b.Property<string>("ConcurrencyStamp").HasColumnType("nvarchar(max)");
+ b.Property<string>("PhoneNumber").HasColumnType("nvarchar(max)");
+ b.Property<bool>("PhoneNumberConfirmed").HasColumnType("bit");
+ b.Property<bool>("TwoFactorEnabled").HasColumnType("bit");
+ b.Property<DateTimeOffset?>("LockoutEnd").HasColumnType("datetimeoffset");
+ b.Property<bool>("LockoutEnabled").HasColumnType("bit");
+ b.Property<int>("AccessFailedCount").HasColumnType("int");
+ b.Property<string>("FirstName").HasColumnType("nvarchar(max)");
+ b.Property<string>("LastName").HasColumnType("nvarchar(max)");
+ b.HasKey("Id");
+ b.HasIndex("NormalizedEmail");
+ b.HasIndex("NormalizedUserName").IsUnique().HasFilter("[NormalizedUserName] IS NOT NULL");
+ b.ToTable("AspNetUsers");
+ });
+
+ modelBuilder.Entity("WebApplication1.Domain.Entities.Department", b =>
+ {
+ b.Property<int>("Id").HasColumnType("int");
+ b.Property<string>("Name").IsRequired().HasMaxLength(100).HasColumnType("nvarchar(100)");
+ b.Property<string>("Manager").HasMaxLength(100).HasColumnType("nvarchar(100)");
+ b.Property<string>("Location").HasMaxLength(100).HasColumnType("nvarchar(100)");
+ b.HasKey("Id");
+ b.ToTable("Departments");
+ });
+
+ modelBuilder.Entity("WebApplication1.Domain.Entities.Course", b =>
+ {
+ b.Property<int>("Id").HasColumnType("int");
+ b.Property<string>("Title").IsRequired().HasMaxLength(100).HasColumnType("nvarchar(100)");
+ b.Property<int>("Credits").HasColumnType("int");
+ b.Property<int>("DepartmentId").HasColumnType("int");
+ b.HasKey("Id");
+ b.HasIndex("DepartmentId");
+ b.ToTable("Courses");
+ });
+
+ modelBuilder.Entity("WebApplication1.Domain.Entities.Instructor", b =>
+ {
+ b.Property<int>("Id").HasColumnType("int");
+ b.Property<string>("FirstName").IsRequired().HasMaxLength(100).HasColumnType("nvarchar(100)");
+ b.Property<string>("LastName").IsRequired().HasMaxLength(100).HasColumnType("nvarchar(100)");
+ b.Property<DateTime>("HireDate").HasColumnType("datetime2");
+ b.Property<int>("DepartmentId").HasColumnType("int");
+ b.Property<decimal?>("Salary").HasColumnType("decimal(18,2)");
+ b.HasKey("Id");
+ b.HasIndex("DepartmentId");
+ b.ToTable("Instructors");
+ });
+
+ migrationBuilder not available in model snapshot...

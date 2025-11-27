@@ -1,0 +1,10 @@
+namespace WebApplication1.Models
+{
+ public class StudentCourse
+ {
+ public int StudentSSN { get; set; }
+ public int CourseId { get; set; }
+ public double Grade { get; set; }
+ public Course? Course { get; set; }
+ }
+}

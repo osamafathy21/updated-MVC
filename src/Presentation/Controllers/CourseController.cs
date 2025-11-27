@@ -1,12 +1,14 @@
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Rendering;
 using WebApplication1.Application.Features.Courses.Commands;
 using WebApplication1.Application.Features.Courses.Queries;
+using WebApplication1.Application.Features.Departments.Queries;
 
 namespace WebApplication1.Presentation.Controllers
 {
-    [Authorize] // All actions require authentication
+    [Authorize]
     public class CourseController : Controller
     {
         private readonly IMediator _mediator;
@@ -16,13 +18,18 @@ namespace WebApplication1.Presentation.Controllers
             _mediator = mediator;
         }
 
-        // GET: Course/Index (Accessible by Admin and Instructor)
-        [Authorize(Roles = "Admin,Instructor")]
+        // GET: Course/Index - any authenticated user can view list
         public async Task<IActionResult> Index()
         {
             var query = new GetAllCoursesQuery();
             var courses = await _mediator.Send(query);
             return View(courses);
+        }
+
+        // Compatibility: support older GetAll links
+        public IActionResult GetAll()
+        {
+            return RedirectToAction(nameof(Index));
         }
 
         // GET: Course/Details/{id} (Accessible by all authenticated users)
@@ -35,10 +42,11 @@ namespace WebApplication1.Presentation.Controllers
 
         // GET: Course/Create (Accessible by Admin only)
         [Authorize(Roles = "Admin")]
-        public IActionResult Create()
+        public async Task<IActionResult> Create()
         {
-            // In a real app, you would populate a ViewBag/ViewModel with Department options
-            return View();
+            var departments = await _mediator.Send(new GetAllDepartmentsQuery());
+            ViewBag.Departments = new SelectList(departments, "Id", "Name");
+            return View(new CreateCourseCommand());
         }
 
         // POST: Course/Create (Accessible by Admin only)
@@ -49,6 +57,8 @@ namespace WebApplication1.Presentation.Controllers
         {
             if (!ModelState.IsValid)
             {
+                var departments = await _mediator.Send(new GetAllDepartmentsQuery());
+                ViewBag.Departments = new SelectList(departments, "Id", "Name");
                 return View(command);
             }
 
@@ -60,6 +70,8 @@ namespace WebApplication1.Presentation.Controllers
             catch (ApplicationException ex)
             {
                 ModelState.AddModelError("", ex.Message);
+                var departments = await _mediator.Send(new GetAllDepartmentsQuery());
+                ViewBag.Departments = new SelectList(departments, "Id", "Name");
                 return View(command);
             }
         }
@@ -70,16 +82,19 @@ namespace WebApplication1.Presentation.Controllers
         {
             var query = new GetCourseByIdQuery { Id = id };
             var courseDto = await _mediator.Send(query);
-            
+
             // Map DTO back to UpdateCommand for the form
-            var command = new UpdateCourseCommand 
-            { 
-                Id = courseDto.Id, 
-                Title = courseDto.Title, 
-                Credits = courseDto.Credits, 
-                DepartmentId = courseDto.DepartmentId 
+            var command = new UpdateCourseCommand
+            {
+                Id = courseDto.Id,
+                Title = courseDto.Title,
+                Credits = courseDto.Credits,
+                DepartmentId = courseDto.DepartmentId
             };
-            
+
+            var departments = await _mediator.Send(new GetAllDepartmentsQuery());
+            ViewBag.Departments = new SelectList(departments, "Id", "Name", command.DepartmentId);
+
             return View(command);
         }
 
@@ -96,6 +111,8 @@ namespace WebApplication1.Presentation.Controllers
 
             if (!ModelState.IsValid)
             {
+                var departments = await _mediator.Send(new GetAllDepartmentsQuery());
+                ViewBag.Departments = new SelectList(departments, "Id", "Name", command.DepartmentId);
                 return View(command);
             }
 
@@ -107,6 +124,8 @@ namespace WebApplication1.Presentation.Controllers
             catch (ApplicationException ex)
             {
                 ModelState.AddModelError("", ex.Message);
+                var departments = await _mediator.Send(new GetAllDepartmentsQuery());
+                ViewBag.Departments = new SelectList(departments, "Id", "Name", command.DepartmentId);
                 return View(command);
             }
             catch (KeyNotFoundException)
